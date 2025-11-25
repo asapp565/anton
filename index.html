@@ -1,4 +1,187 @@
-<div class="pizza-box">
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Om Meg</title>
+    <style>
+      body {
+        background-color: #0b132b; /* Mørk marineblå */
+        color: #f4f4f9;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      h1, h2 {
+        color: #00bfa6; /* Turkis */
+      }
+
+      img {
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 60%;
+        background-color: #1c2541;
+        color: white;
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+      }
+
+      th, td {
+        border: 1px solid #ffd700;
+        padding: 10px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #3a506b;
+      }
+
+      td {
+        background-color: #5bc0be;
+        color: #000;
+      }
+
+      .box {
+        border-radius: 10px;
+        padding: 20px;
+        margin-top: 20px;
+      }
+
+      .cv-title {
+        background-color: #ffb703;
+        color: #001f3f;
+        padding: 10px;
+        border-radius: 8px;
+      }
+
+      .login-box {
+        background-color: #ffd6e0;
+        color: #000;
+        width: 260px;
+        box-shadow: 0 0 15px rgba(255,105,180,0.4);
+      }
+
+      .programmering-box {
+        background-color: #14213d;
+        color: #ffb703;
+        box-shadow: 0 0 15px rgba(255,183,3,0.4);
+      }
+
+      .pizza-box {
+        background-color: #1c2541;
+        color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        width: 350px;
+        box-shadow: 0 0 15px rgba(0,191,166,0.4);
+        margin-top: 30px;
+      }
+
+      input, select, textarea {
+        margin-top: 5px;
+        padding: 5px;
+        border-radius: 5px;
+        border: 1px solid #00bfa6;
+        width: 95%;
+      }
+
+      input[type="submit"] {
+        background-color: #ffb703;
+        color: #000;
+        font-weight: bold;
+        border: none;
+        width: 100%;
+        cursor: pointer;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #ffaa00;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Om Meg</h1>
+    <p>Bilde av naturen</p>
+    <img src="https://www.veggbilder.no/wp-content/uploads/KJ1120-preview-1-1200x400.jpg" width="500" alt="Naturbilde">
+
+    <h1 class="cv-title">Kort CV</h1>
+    <p><b>Navn:</b> Anton Vasyliev</p>
+    <p><b>E-postadresse:</b> toni.vasilev053@gmail.com</p>
+    <p><b>Telefon:</b> 47 40176134</p>
+    <p><b>Adresse:</b> Lilleakerveien 43c, 0284 Oslo, Oslo, Norge</p>
+    <p><b>Fødselsdato:</b> 16.5.2005</p>
+    <p><b>Nasjonalitet:</b> Ukraina</p>
+
+    <h2>Utdanning</h2>
+    <ul>
+      <li>Videregående skole Vg1 – Kiev</li>
+      <li>Videregående skole – Norskkurs, Oslo</li>
+      <li>Videregående skole Vg1 – Elektro og datateknologi, Oslo</li>
+      <li>Videregående skole Vg2 – Datateknologi og elektronikk, Oslo</li>
+      <li>Videregående skole Vg3 – Datateknologi og elektronikk, Oslo</li>
+    </ul>
+
+    <h2>Hobbyer</h2>
+    <p>Jeg liker å spille <b>fotball</b>, <b>tennis</b> og <b>golf</b> på fritiden.</p>
+   
+    <h2 style="color:#ffd700;">Personer og yrker</h2>
+    <table>
+      <tr>
+        <th>Navn</th>
+        <th>Yrke</th>
+      </tr>
+      <tr>
+        <td>Halland</td>
+        <td>Footballer</td>
+      </tr>
+      <tr>
+        <td>Kari</td>
+        <td>Programmerer</td>
+      </tr>
+      <tr>
+        <td>Mbappe</td>
+        <td>Tekniker</td>
+      </tr>
+    </table>
+
+    <p>Besøk 
+      <a href="https://www.w3schools.com/" target="_blank">
+        W3Schools
+      </a> 
+      for mer informasjon om HTML og CSS.
+    </p>
+
+    <div class="programmering-box box">
+      <h1 style="font-size: 28px;">Programmering</h1>
+    </div>
+
+    <div class="login-box box">
+      <h1 style="font-size: 24px;">LOGIN</h1>
+      <form>
+        <h6>Skriv E-post</h6>
+        <input type="text" /><br>
+        <h6>Skriv Mobilnummer</h6>
+        <input type="number" /><br><br>
+        
+        <label>Velg favorittfarge:</label><br>
+        <input type="color"><br><br>
+
+        <h2 style="font-size:18px;">Velg kjønn</h2>
+        <label>Mann</label>
+        <input type='radio' name='valg'> <br>
+        <label>Kvinne</label>
+        <input type='radio' name='valg'> <br>
+        <label>Vil ikke svare</label>
+        <input type='radio' name='valg'> <br><br>
+
+        <input type="button" value="Logg inn">
+      </form>
+    </div>
+
+    
+    <div class="pizza-box">
       <h2>🍕 Bestill Pizza</h2>
       <form>
         <label>Navn:</label><br>
@@ -39,3 +222,12 @@
       </form>
     </div>
    
+
+    <br>
+    <img src='c/img.jpg' alt='bilde fant ikke' style='height:100px;width:100px;float:left;margin-right:10px;border-radius:10px;box-shadow:0 0 10px rgba(255,215,0,0.4);'>
+    <p>bernabeu stadion.</p>
+  </body>
+</html>
+
+
+
